@@ -52,8 +52,8 @@ a{color:#8a4300}.meta{color:#6f5a45;font-size:.95rem}
 <p>유럽 등 동의가 필요한 지역에서는 광고를 보여 주기 전에 동의를 묻고, 게임 설정의 "광고 개인정보 설정"에서 선택을 바꿀 수 있습니다.</p>
 <h3>게임 통계 (Google Firebase Analytics)</h3>
 <p>통계 기능이 들어간 버전에서는 난이도 조절과 오류 개선을 위해 판 결과, 게임 재화 사용, 선택한 언어, 광고·상점 이용 여부, 기기와 앱 버전 정보, 앱 설치 식별자를 수집할 수 있습니다. 이름이나 연락처는 포함하지 않습니다.</p>
-<h3>앱 내 구매와 구독 (Google Play)</h3>
-<p>광고 제거 같은 일회성 상품과 치즈 클럽 같은 정기 구독을 판매하는 경우, 결제는 모두 Google Play가 처리합니다. 개발자는 카드 번호 같은 결제 수단 정보를 받지 않습니다. 상품 제공, 구매 복원, 환불 확인을 위해 상품 이름, 주문 번호, 구매·구독 상태는 확인할 수 있습니다.</p>
+<h3>앱 내 구매 (Google Play)</h3>
+<p>광고 제거 같은 일회성 상품과 치즈 클럽 같은 한 달 이용권(자동 결제 없음)을 판매하는 경우, 결제는 모두 Google Play가 처리합니다. 개발자는 카드 번호 같은 결제 수단 정보를 받지 않습니다. 상품 제공, 구매 복원, 환불 확인을 위해 상품 이름, 주문 번호, 구매 상태는 확인할 수 있습니다.</p>
 <h3>문의 이메일</h3>
 <p>이메일로 문의하시면 답변을 위해 이메일 주소와 보내 주신 내용을 이용합니다.</p>
 <h3>기록 카드 저장과 공유</h3>
@@ -89,7 +89,7 @@ a{color:#8a4300}.meta{color:#6f5a45;font-size:.95rem}
 <ul>
 <li><strong>게임 기록:</strong> 기기 설정에서 게임의 저장 공간을 비우거나 앱을 지우면 기기에서 삭제됩니다. 백업을 켜 두었다면 다시 설치할 때 기록이 돌아올 수 있으니, 완전히 지우려면 구글 드라이브의 백업 메뉴에서 기기 백업도 삭제해 주세요.</li>
 <li><strong>광고 ID:</strong> 안드로이드 설정의 Google &gt; 광고에서 재설정하거나 삭제할 수 있습니다. 메뉴 이름은 기기마다 다를 수 있습니다.</li>
-<li><strong>구독:</strong> <a href="https://play.google.com/store/account/subscriptions">Google Play 구독 메뉴</a>에서 해지할 수 있습니다. 앱을 지워도 구독은 자동으로 해지되지 않습니다.</li>
+<li><strong>치즈 클럽:</strong> 한 달이 지나면 저절로 끝나고 자동으로 결제되지 않으므로 해지할 필요가 없습니다.</li>
 <li><strong>삭제 요청:</strong> <a href="mailto:mochipaw.games@gmail.com">mochipaw.games@gmail.com</a>으로 "개인정보 삭제 요청"이라고 보내 주세요. 30일 안에 처리 결과를 알려 드립니다. 법에 따라 보관해야 하는 정보는 그 기간이 지난 뒤 삭제합니다.</li>
 </ul>
 <p>이용자는 자신의 정보에 대해 열람, 수정, 삭제, 처리 정지를 요청하고 동의를 거둘 수 있습니다. 개발자는 기기 안의 기록이나 구글이 가진 정보에 직접 접근할 수 없는 경우가 있으며, 이때는 직접 처리하는 방법을 안내해 드립니다.</p>
@@ -128,8 +128,8 @@ Effective date: December 25, 2026</p>
 <p>Where consent is required, such as in Europe, we ask before showing ads. You can change your choice under "Ad privacy settings" in the Game's settings.</p>
 <h3>Game statistics (Google Firebase Analytics)</h3>
 <p>Versions that include statistics may collect run results, use of in-game currency, selected language, whether ads or the shop were used, device and app version, and an app installation identifier. We use this to balance the Game and fix problems. It does not include your name or contact details.</p>
-<h3>In-app purchases and subscriptions (Google Play)</h3>
-<p>Where we sell one-time items such as ad removal, or recurring subscriptions such as Cheese Club, Google Play handles all payments. The Developer does not receive payment details such as card numbers. We can see the product name, order number and purchase or subscription status in order to deliver items, restore purchases and check refunds.</p>
+<h3>In-app purchases (Google Play)</h3>
+<p>Where we sell one-time items such as ad removal, or one-month passes such as Cheese Club (no automatic renewal), Google Play handles all payments. The Developer does not receive payment details such as card numbers. We can see the product name, order number and purchase status in order to deliver items, restore purchases and check refunds.</p>
 <h3>Support emails</h3>
 <p>If you email us, we use your email address and message to reply.</p>
 <h3>Saving and sharing record cards</h3>
@@ -165,7 +165,7 @@ Effective date: December 25, 2026</p>
 <ul>
 <li><strong>Game data:</strong> Clear the Game's storage in your device settings or uninstall it to delete the data from your device. If backup is on, your data may return when you reinstall. To remove it completely, also delete the device backup from the backups menu in Google Drive.</li>
 <li><strong>Advertising ID:</strong> Reset or delete it in Android settings under Google &gt; Ads. Menu names vary by device.</li>
-<li><strong>Subscriptions:</strong> Cancel in <a href="https://play.google.com/store/account/subscriptions">Google Play subscriptions</a>. Uninstalling the Game does not cancel a subscription.</li>
+<li><strong>Cheese Club:</strong> It ends by itself after one month and is never charged automatically, so there is nothing to cancel.</li>
 <li><strong>Deletion requests:</strong> Email <a href="mailto:mochipaw.games@gmail.com">mochipaw.games@gmail.com</a> with the subject "Data deletion request". We will tell you the outcome within 30 days. Information we must keep by law is deleted after that period ends.</li>
 </ul>
 <p>You may ask to access, correct, delete or restrict the use of your information, and you may withdraw consent. In some cases the Developer has no direct access to data on your device or held by Google. We will then explain how you can manage it yourself.</p>
@@ -203,8 +203,8 @@ Effective date: December 25, 2026</p>
 <p>ヨーロッパなど同意が必要な地域では、広告を表示する前に同意を確認します。選択はゲーム設定の「広告のプライバシー設定」から変更できます。</p>
 <h3>ゲーム統計(Google Firebase Analytics)</h3>
 <p>統計機能を含むバージョンでは、難易度の調整や不具合の改善のため、プレイ結果、ゲーム内通貨の使用、選択した言語、広告やショップの利用有無、端末とアプリのバージョン情報、アプリのインストール識別子を収集することがあります。氏名や連絡先は含まれません。</p>
-<h3>アプリ内購入と定期購入(Google Play)</h3>
-<p>広告削除などの買い切り商品や、チーズクラブなどの定期購入を販売する場合、決済はすべて Google Play が処理します。開発者がカード番号などの支払い情報を受け取ることはありません。商品の提供、購入の復元、払い戻しの確認のため、商品名、注文番号、購入・定期購入の状態を確認することがあります。</p>
+<h3>アプリ内購入(Google Play)</h3>
+<p>広告削除などの買い切り商品や、チーズクラブなどの1か月パス(自動更新なし)を販売する場合、決済はすべて Google Play が処理します。開発者がカード番号などの支払い情報を受け取ることはありません。商品の提供、購入の復元、払い戻しの確認のため、商品名、注文番号、購入の状態を確認することがあります。</p>
 <h3>お問い合わせメール</h3>
 <p>メールでお問い合わせいただいた場合、返信のためにメールアドレスと内容を利用します。</p>
 <h3>記録カードの保存と共有</h3>
@@ -240,7 +240,7 @@ Effective date: December 25, 2026</p>
 <ul>
 <li><strong>ゲームデータ:</strong> 端末の設定で本ゲームのストレージを消去するか、アプリを削除すると、端末から消去されます。バックアップがオンの場合、再インストール時にデータが戻ることがあります。完全に削除するには、Google ドライブのバックアップメニューから端末のバックアップも削除してください。</li>
 <li><strong>広告 ID:</strong> Android の設定の「Google」&gt;「広告」でリセットまたは削除できます。メニュー名は端末により異なることがあります。</li>
-<li><strong>定期購入:</strong> <a href="https://play.google.com/store/account/subscriptions">Google Play の定期購入メニュー</a>から解約できます。アプリを削除しても定期購入は自動的に解約されません。</li>
+<li><strong>チーズクラブ:</strong> 1か月で自然に終了し、自動で課金されないため、解約の手続きは不要です。</li>
 <li><strong>削除のご依頼:</strong> <a href="mailto:mochipaw.games@gmail.com">mochipaw.games@gmail.com</a> まで、件名「個人情報の削除依頼」でお送りください。30日以内に結果をお知らせします。法令により保存が必要な情報は、その期間が過ぎた後に削除します。</li>
 </ul>
 <p>利用者は、ご自身の情報について、開示、訂正、削除、利用停止を求めることや、同意を撤回することができます。端末内のデータや Google が保有する情報に開発者が直接アクセスできない場合は、ご自身で管理する方法をご案内します。</p>
